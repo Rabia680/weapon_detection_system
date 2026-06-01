@@ -1,0 +1,5 @@
+Backend/best.pt
+Backend/uploads/
+Frontend/weapon-frontend/node_modules/
+__pycache__/
+*.pyc
